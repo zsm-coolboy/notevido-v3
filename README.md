@@ -22,7 +22,6 @@ workflow/tools/    plan.py / layout.py / glyphs.py / sfx.py / proptest.py / safe
 templates/         plan.example.md / ui_panels.html
 assets/            fonts/ + glyphs.json（增量字模缓存）
 films/paper-v3/    plan.md / storyboard.md / note.json / film.json / media / audio
-films/paper-v2/    上一版对照（不含成片 mp4）
 docs/skill/        notevido SKILL.md + references（工作流说明）
 ```
 
@@ -42,6 +41,7 @@ node workflow/engine/hyperframes.mjs check paper-v3
 
 `make` = plan + glyphs + layout + video + sfx + mux；输出在
 `films/paper-v3/out/paper-v3.mp4`（成片视频未入库，仓库只保留可复现的 JSON/plan/素材）。
+成片与源码包见 [v3.0.0 release](https://github.com/zsm-coolboy/notevido-v3/releases/tag/v3.0.0)。
 
 ## 配置
 
