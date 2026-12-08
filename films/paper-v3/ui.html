@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#DDD9CF;font-family:"Microsoft YaHei",system-ui,sans-serif}
+.panel{width:1000px;height:700px;position:relative;overflow:hidden;border-radius:4px}
+.ed{background:#FFFDF8}
+.ed .body{display:flex;font-family:Consolas,"Courier New",monospace;font-size:24px;line-height:42px;padding:30px 0}
+.ed .ln{width:70px;text-align:right;padding-right:18px;color:#B9B4A8;user-select:none}
+.ed .code{padding-left:12px;white-space:pre;color:#2B2B30}
+.k{color:#A0522D}.s{color:#2E7D32}.n{color:#1565C0}.f{color:#8E44AD}.c{color:#9A958B}
+.term{background:#1E1E22}
+.term .body{padding:34px;white-space:pre;font-family:Consolas,"Courier New",monospace;font-size:25px;line-height:42px;color:#D6D2C8}
+.term .p{color:#7FD37F}.term .cmd{color:#FFF3C4}.term .dim{color:#8C8880}
+.term .ok{color:#FFCB1F}.term .big{color:#8EE08E}
+</style></head><body>
+
+<div class="panel ed" id="panel_plan">
+  <div class="body">
+    <div class="ln">1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15</div>
+    <div class="code"><span class="k">@id</span>       <span class="s">paper-v2</span>
+<span class="k">@copy</span>     <span class="s">copy.txt</span>
+<span class="k">@audio</span>    <span class="s">audio/voice_48k.wav</span>
+<span class="k">@end_hold</span> <span class="n">2.4</span>
+
+<span class="f">banner</span> 一条口播 一张会写的纸 <span class="c">| n=01</span>
+<span class="f">w</span>      不翻页 不切场，镜头跟着笔走
+<span class="f">flow</span>   切句 → 配音 → 排版 → 渲染
+<span class="f">window</span> <span class="s">media/ui_plan.jpg</span> <span class="c">| z=1.88</span>
+<span class="f">compare</span> 旧流程 vs v2 :: 手写坐标 :: 一行 plan
+<span class="f">meter</span>  生产时间 <span class="c">| value=.33 | text=3×</span>
+<span class="f">tags</span>   真实图标 / 箭头流程 / 重点盖章
+<span class="f">check</span>  本片要点 :: 一页到底 / 素材真实
+<span class="c"># 没有一处 y 坐标，没有一个时间码</span></div>
+  </div>
+</div>
+
+<div class="panel term" id="panel_terminal">
+  <div class="body"><span class="p">›</span> <span class="cmd">node workflow/engine/hyperframes.mjs make paper-v2</span>
+<span class="dim">[ensure] sketch.js · ZK.ttf · PH.ttf</span>
+plan  <span class="ok">14 元素 / 13 字幕 / 纸面 3883px</span>
+film.json  mode=flow  dur=<span class="ok">39.7s</span>  els=14
+<span class="dim">[video] 1191 帧 @30fps ...</span>
+[video] video.mp4  <span class="big">8.1s</span>  <span class="big">147 fps</span>
+[mux] loudnorm -14 LUFS · aac 192k
+[make] -> films/paper-v2/out/paper-v2.mp4</div>
+</div>
+
+</body></html>

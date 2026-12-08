@@ -1,0 +1,889 @@
+{
+  "schema": "jianying-voices-v1",
+  "sources": [
+    "JIANYING_SKILL_ROOT/data/tts_speakers.csv",
+    "JIANYING_DRAFT_BASE"
+  ],
+  "voices": {
+    "直率英子": {
+      "speaker": "zh_female_naying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "小孩": {
+      "speaker": "zh_female_xiaopengyou",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "磁性男声": {
+      "speaker": "zh_male_iclvop_zhangjinxiangnanzhu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "译制片男": {
+      "speaker": "BV408_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "清亮男声": {
+      "speaker": "zh_male_iclvop_xiaolinkepu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "猴哥": {
+      "speaker": "zh_male_sunwukong_clone2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "熊二": {
+      "speaker": "zh_male_xionger_stream_gpu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "解说小帅": {
+      "speaker": "BV411_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "甜美女声": {
+      "speaker": "ICL_zh_female_basidigua2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "沉稳解说": {
+      "speaker": "BV701_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "娱乐扒妹": {
+      "speaker": "BV005_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "蜡笔小妮": {
+      "speaker": "zh_female_yingtiannini",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "温柔姐姐": {
+      "speaker": "zh_female_inspirational",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "萌娃百科": {
+      "speaker": "zh_male_zhengtaikp",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "小姐姐": {
+      "speaker": "BV001_fast_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "赛事解说": {
+      "speaker": "BV414_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "电视广告": {
+      "speaker": "BV433_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "古风男主": {
+      "speaker": "zh_male_novel_clone2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "紫薇": {
+      "speaker": "zh_female_ziwei",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "皇上": {
+      "speaker": "zh_male_silang_stream_gpu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "东北老铁": {
+      "speaker": "BV021_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "懒小羊": {
+      "speaker": "BV426_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "端庄女声": {
+      "speaker": "ICL_zh_female_jilupianxq2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "甜美解说": {
+      "speaker": "BV405_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "朗诵男声": {
+      "speaker": "zh_male_iclvop_chenxuanad",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "萌萌小可酱": {
+      "speaker": "zh_female_iclvop_zdjxsusuyule",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "曼波讲故事": {
+      "speaker": "ICL_zh_female_manbo_jianying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "俏皮少女": {
+      "speaker": "zh_female_iclvop_gzycwxiangling",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "佩奇猪": {
+      "speaker": "zh_female_peiqi",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "阳光男生": {
+      "speaker": "BV056_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "深情男低音": {
+      "speaker": "zh_male_iclvop_miaojijsqinggan",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "专题片配音": {
+      "speaker": "ICL_zh_female_pangbaiyw",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "台湾男生": {
+      "speaker": "zh_male_taiwan_clone2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "步行街促销女": {
+      "speaker": "zh_female_iclvop_zdjxsusujiaomai",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "广西表哥": {
+      "speaker": "BV213_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "娱乐小喇叭": {
+      "speaker": "zh_female_iclvop_zdjxsusukeli",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "容嬷嬷": {
+      "speaker": "BV430_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "TVB女声": {
+      "speaker": "BV409_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "小女孩": {
+      "speaker": "BV064_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "古文朗诵": {
+      "speaker": "zh_female_iclvop_zdjxsmmguwen",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "英语女王": {
+      "speaker": "en_female_kat_clone2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "刘语熙": {
+      "speaker": "zh_female_aoyunliuyuxi",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "咆哮哥": {
+      "speaker": "BV144_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "情感频道": {
+      "speaker": "ICL_zh_male_qinggandiantai",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "感冒电音": {
+      "speaker": "zh_female_ganmaodianyin",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "心灵鸡汤": {
+      "speaker": "BV403_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "新闻女主播": {
+      "speaker": "zh_female_iclvop_dzyboyin",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "低声耳语": {
+      "speaker": "zh_female_iclvop_gzylxjasmr",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "新闻男声": {
+      "speaker": "BV002_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "激昂旁白": {
+      "speaker": "ICL_zh_male_jilupianjmh",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "接地气解说": {
+      "speaker": "zh_male_iclvop_zdjxjamesguangbo",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "肥花花姐姐": {
+      "speaker": "ICL_zh_female_feihuahua",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "亲切女声": {
+      "speaker": "BV007_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "新闻男主播": {
+      "speaker": "zh_male_iclvop_zhanghangxiaoshuo",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "阴柔霸气男": {
+      "speaker": "zh_male_iclvop_gzywzqyinrounan",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "如来佛祖": {
+      "speaker": "zh_male_rulaifo",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "知识讲解": {
+      "speaker": "BV102_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "欢快讲解": {
+      "speaker": "ICL_zh_female_kepumanbucuo",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "厚实男声": {
+      "speaker": "ICL_zh_male_houzhongzhengqi",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "经典旁白": {
+      "speaker": "zh_male_iclvop_surenalongjilupian",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "新闻女声": {
+      "speaker": "BV011_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "纪录片女声": {
+      "speaker": "ICL_zh_female_jilupianlxj3",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "做作夹子音": {
+      "speaker": "zh_female_jiazi",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "舌尖解说": {
+      "speaker": "zh_male_commentate_emo_neutral",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "知性女声": {
+      "speaker": "BV009_DPE_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "方言吐槽": {
+      "speaker": "ICL_zh_male_dengxiansencx",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "台湾女生": {
+      "speaker": "BV025_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "娱乐扒妹II": {
+      "speaker": "zh_female_f220_yule",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "小魔童": {
+      "speaker": "zh_male_nezha",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "萌娃": {
+      "speaker": "BV051_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "企业宣讲师": {
+      "speaker": "zh_male_iclvop_surenyyypeixun",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "温情旁白": {
+      "speaker": "zh_female_iclvop_zdjxdyztjilupian",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "沉稳男声": {
+      "speaker": "zh_male_vopyounan",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "温暖男声": {
+      "speaker": "ICL_zh_male_shuyisyh",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "甜心妹妹": {
+      "speaker": "zh_female_guaiqiaogirl",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "广告男声": {
+      "speaker": "zh_male_ad",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "娇羞猴哥": {
+      "speaker": "zh_male_hougedaiyu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "紫薇说唱": {
+      "speaker": "zh_female_ziwei_rap",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "川妹子": {
+      "speaker": "zh_female_chuanmei",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "情感语录": {
+      "speaker": "BV145_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "太乙": {
+      "speaker": "zh_male_taiyizhenren",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "讲解男声": {
+      "speaker": "zh_male_iclvop_limintaodianshang",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "派星星": {
+      "speaker": "BV417_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "默默讲电影": {
+      "speaker": "ICL_zh_male_momodianying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "周星星": {
+      "speaker": "zh_male_renmao_mars_bigtts",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "清爽男声": {
+      "speaker": "zh_male_iclvop_huaxuekepu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "温婉女声": {
+      "speaker": "zh_female_iclvop_gzyxqmama",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "八戒": {
+      "speaker": "zh_male_zhubajie_clone2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "柜哥": {
+      "speaker": "zh_male_beautymakeup",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "西安掌柜": {
+      "speaker": "BV210_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "叫卖女声": {
+      "speaker": "zh_female_iclvop_zdjxsmmjiaomai",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "动漫小新": {
+      "speaker": "BV050_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "激昂男生": {
+      "speaker": "ICL_zh_male_szrhejiaxing2_jianying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "Adorable Girl (English)": {
+      "speaker": "BV506_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "幺妹": {
+      "speaker": "BV221_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "喜庆拜年娃": {
+      "speaker": "zh_male_iclvop_gzyyldada",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "随性女声": {
+      "speaker": "BV149_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "新闻男主播2": {
+      "speaker": "zh_male_iclvop_djlticaiboyin",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "动漫海绵": {
+      "speaker": "BV063_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "吴敏霞": {
+      "speaker": "zh_female_aoyunwuminxia",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "甜美小乔": {
+      "speaker": "zh_female_iclvop_zdjxsusuxiaoqiao",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "搞怪弟弟": {
+      "speaker": "ICL_zh_male_malacx",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "生活导师": {
+      "speaker": "ICL_zh_female_szrtangtang_jianying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "魅力女友": {
+      "speaker": "zh_female_meilinvyou_moon_bigtts",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "猴哥说唱": {
+      "speaker": "zh_male_sunwukong_rap",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "网文解说": {
+      "speaker": "BV406_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "播音旁白": {
+      "speaker": "zh_male_voplvyou",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "名侦探小子": {
+      "speaker": "ICL_zh_male_kenanwaww_jianying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "知青小红": {
+      "speaker": "ICL_zh_female_genzhengmiaohong",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "粤语男声": {
+      "speaker": "BV026_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "黛玉": {
+      "speaker": "BV425_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "宣传男声": {
+      "speaker": "zh_male_iclvop_xssyhguanggao",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "抽象苦命音": {
+      "speaker": "ICL_zh_male_renji_jianying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "萌萌小龙": {
+      "speaker": "zh_male_nailong",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "壮阔旁白": {
+      "speaker": "zh_male_iclvop_gzyzhzhengqi",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "元气少女": {
+      "speaker": "zh_female_yqxiaokui",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "新闻女主播2": {
+      "speaker": "zh_female_iclvop_xstaiyangguangbo",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "腹黑真君": {
+      "speaker": "ICL_zh_male_fuheizhenjun",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "耍酷解说": {
+      "speaker": "ICL_zh_male_linzhijincx",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "活泼莉莉": {
+      "speaker": "ICL_zh_female_gujiali",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "阳光少年": {
+      "speaker": "zh_male_shaonianzixin_moon_bigtts",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "智慧老者": {
+      "speaker": "zh_male_iclvop_xiaolinlaotou",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "温柔馨馨": {
+      "speaker": "ICL_zh_female_szrxinxin_jianying",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "C维游戏解说": {
+      "speaker": "ICL_zh_male_cwei2",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "少儿故事": {
+      "speaker": "zh_female_story",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "温柔男主": {
+      "speaker": "zh_male_iclvop_chenxuanqinggan",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "雅痞大叔": {
+      "speaker": "BV107_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "清润女声": {
+      "speaker": "zh_female_lrltygklndxs_emo_v2_mars_bigtts",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "深情诉说": {
+      "speaker": "zh_female_iclvop_wuxinyunvzhu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "观音菩萨": {
+      "speaker": "zh_female_gentlemother",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "呆萌胖娃": {
+      "speaker": "zh_male_iclvop_gzygymdudu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "科普男声": {
+      "speaker": "zh_male_iclvop_chenxuankepu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "饱满男声": {
+      "speaker": "zh_male_iclvop_xsymzguanggao",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "乖巧妹妹": {
+      "speaker": "zh_female_tianxingirl",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "纪录片解说": {
+      "speaker": "zh_male_rendongteng",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "悬疑解说": {
+      "speaker": "zh_male_changtianyi_xuanyi",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "电台广播": {
+      "speaker": "zh_female_diantaiguanggao",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "盐系女生": {
+      "speaker": "zh_female_iclvop_gzycwwenrou",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "重庆小伙": {
+      "speaker": "BV019_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "正气男声": {
+      "speaker": "zh_male_iclvop_xsfzzjiangjun",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "清亮男声Pro": {
+      "speaker": "zh_male_xlgaoxiaonan_emo_v2_mars_bigtts",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "讲解旁白": {
+      "speaker": "zh_male_iclvop_xsskdjieshuo",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "河南大叔": {
+      "speaker": "BV214_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "天线波波": {
+      "speaker": "BV427_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "恐怖电影": {
+      "speaker": "zh_male_gukongbu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "乖巧女孩": {
+      "speaker": "zh_female_iclvop_jiangsiqitongsheng",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "和蔼爷爷": {
+      "speaker": "zh_male_iclvop_zhanghangyeye",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "顾姐": {
+      "speaker": "zh_female_guli_stream_gpu",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "天津小哥": {
+      "speaker": "BV212_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "威猛震天": {
+      "speaker": "BV431_streaming_effect",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "促销男声": {
+      "speaker": "BV401_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "年轻主妇": {
+      "speaker": "zh_female_iclvop_xsnanfeng",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "安琦拉": {
+      "speaker": "zh_female_angela",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "感性磁声": {
+      "speaker": "zh_male_iclvop_gzymxyqinggan",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "活泼主播": {
+      "speaker": "ICL_zh_female_mizige",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "深沉讲述": {
+      "speaker": "zh_male_iclvop_miaojijsjilupian",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "云龙哥": {
+      "speaker": "BV432_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "靓女": {
+      "speaker": "BV424_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "说唱小哥": {
+      "speaker": "BR001_streaming",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "玲玲姐姐": {
+      "speaker": "zh_female_linzhiling",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "奇迹少女": {
+      "speaker": "zh_female_iclvop_zdjxsusunuanuan",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "活泼女孩": {
+      "speaker": "ICL_zh_female_huoponvhai",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "情感老师": {
+      "speaker": "ICL_zh_female_guoyannan",
+      "source": "csv",
+      "categories": "tts|热门"
+    },
+    "番茄-枫林晚安": {
+      "speaker": "ICL_9a44ff88d0c6",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "情歌王": {
+      "speaker": "VOV106_bytesing3_zhaopengyou",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "霸总": {
+      "speaker": "zh_male_nanshezhang_bazong_clone2",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "zh_male_sunwukong_clone2": {
+      "speaker": "zh_male_xionger_stream_gpu",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "台湾妹": {
+      "speaker": "ICL_e6c759b1a39c",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "对！我是苏苏": {
+      "speaker": "ICL_08e2f7d1c7dd",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "水晶球": {
+      "speaker": "MEGA_w63LWGHLvOA",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "鸡汤": {
+      "speaker": "ICL_f36d34f2418e",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "浑厚旁白": {
+      "speaker": "mercury_yunze_24k",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "水晶球女声": {
+      "speaker": "ICL_674fdc42faf2",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "台湾腔甜妹": {
+      "speaker": "zh_female_xiaohe_saturn_bigtts",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "真人播客女": {
+      "speaker": "zh_female_mizai_saturn_bigtts",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    },
+    "憨熊": {
+      "speaker": "zh_male_xionger_stream_gpu",
+      "source": "draft",
+      "categories": "超仿真|VIP"
+    }
+  }
+}

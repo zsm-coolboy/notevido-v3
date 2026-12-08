@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Microsoft YaHei","PingFang SC",sans-serif; background:#eef1f6; }
+  .panel { width:900px; height:560px; position:relative; overflow:hidden;
+           background:#f7f8fb; border:1px solid #dfe3ec; }
+
+  /* ── 窗口 chrome ── */
+  .win { position:absolute; inset:0; background:#fff; display:flex; flex-direction:column;
+         box-shadow:0 0 0 1px #e3e6ee; }
+  .titlebar { height:44px; background:#fbfbfd; border-bottom:1px solid #eceef4;
+              display:flex; align-items:center; padding:0 18px; gap:8px; flex:none; }
+  .dot { width:12px; height:12px; border-radius:50%; }
+  .dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
+  .title { flex:1; text-align:center; font-size:15px; color:#5b6070; font-weight:600; padding-right:60px; }
+  .body { flex:1; display:flex; min-height:0; }
+
+  /* ── 侧边栏 ── */
+  .side { width:210px; background:#23283a; color:#c9cede; padding:18px 14px; flex:none; font-size:13px; }
+  .brand { font-size:20px; font-weight:800; color:#fff; margin-bottom:22px; display:flex; align-items:center; gap:9px; }
+  .brand i { width:26px; height:26px; border-radius:7px; background:linear-gradient(135deg,#5b7cfa,#8a5cf6); display:inline-block; }
+  .newbtn { border:1px solid #4a516b; background:#2d334a; border-radius:8px; padding:9px 12px;
+            color:#e8ebf5; font-weight:600; margin-bottom:18px; }
+  .sect { color:#7b829b; font-size:11px; letter-spacing:1px; margin:16px 0 8px; }
+  .sess { padding:8px 10px; border-radius:7px; margin-bottom:4px; color:#aeb5c9; }
+  .sess.on { background:#343b55; color:#fff; }
+
+  /* ── 主区 ── */
+  .main { flex:1; padding:26px 30px; display:flex; flex-direction:column; min-width:0; }
+  .hint { font-size:13px; color:#9aa1b4; margin-bottom:8px; }
+
+  /* 输入框 */
+  .prompt { border:2px solid #5b7cfa; border-radius:14px; background:#fff; padding:16px 18px;
+            box-shadow:0 6px 24px rgba(91,124,250,.14); }
+  .prompt .txt { font-size:16px; color:#2c3145; line-height:1.6; min-height:48px; }
+  .prompt .caret { display:inline-block; width:2px; height:18px; background:#5b7cfa; vertical-align:-3px; animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50%{opacity:0} }
+  .prompt .row { display:flex; align-items:center; gap:10px; margin-top:14px; }
+  .pill { font-size:12px; color:#5b6070; background:#f0f2f8; border-radius:16px; padding:6px 12px; }
+  .send { margin-left:auto; width:34px; height:34px; border-radius:9px; background:#5b7cfa;
+          display:flex; align-items:center; justify-content:center; color:#fff; font-size:18px; }
+
+  /* 权限下拉 */
+  .permwrap { position:relative; margin-top:16px; }
+  .permbtn { display:inline-flex; align-items:center; gap:8px; font-size:13px; color:#5b6070;
+             background:#f0f2f8; border-radius:9px; padding:9px 14px; }
+  .permbtn b { color:#2c3145; }
+  .menu { position:absolute; left:0; top:44px; width:330px; background:#fff; border:1px solid #e2e6f0;
+          border-radius:12px; box-shadow:0 12px 36px rgba(30,40,80,.18); padding:6px; z-index:5; }
+  .menu .mi { padding:11px 13px; border-radius:8px; font-size:13px; color:#4a5063; display:flex; align-items:center; gap:10px; }
+  .menu .mi .ic { width:18px; color:#9aa1b4; }
+  .menu .mi small { display:block; color:#a2a9bb; font-size:11px; margin-top:2px; }
+  .menu .mi.hot { background:#eef2ff; color:#3451d8; font-weight:700; }
+  .menu .mi.hot .ic { color:#3451d8; }
+  .menu .mi.hot small { color:#6f83d8; }
+  .check { margin-left:auto; color:#3451d8; font-weight:800; }
+
+  /* 拖拽区 */
+  .drop { flex:1; border:2px dashed #8a9bea; border-radius:14px; background:#f5f7ff;
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; margin-top:16px; }
+  .drop .big { font-size:19px; color:#3c4a86; font-weight:700; }
+  .drop .sub { font-size:13px; color:#8792bd; }
+  .files { display:flex; gap:12px; margin-top:6px; }
+  .file { width:120px; height:74px; border-radius:9px; background:#fff; border:1px solid #d9def0;
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px;
+          box-shadow:0 3px 10px rgba(40,50,90,.06); }
+  .file .fi { font-size:22px; color:#5b7cfa; }
+  .file .fn { font-size:11px; color:#64708f; }
+
+  /* 技能列表 */
+  .search { border:1px solid #dfe3ec; border-radius:10px; padding:11px 14px; font-size:14px;
+            color:#2c3145; background:#fff; display:flex; align-items:center; gap:9px; }
+  .search .k { color:#9aa1b4; }
+  .skill { margin-top:12px; border:1px solid #dfe3ec; border-radius:12px; background:#fff; padding:15px 16px;
+           display:flex; gap:14px; align-items:flex-start; }
+  .skill.sel { border-color:#5b7cfa; box-shadow:0 4px 18px rgba(91,124,250,.14); background:#f8faff; }
+  .skill .ico { width:44px; height:44px; border-radius:11px; background:linear-gradient(135deg,#22c1a4,#0f9b8e);
+                color:#fff; display:flex; align-items:center; justify-content:center; font-size:22px; flex:none; }
+  .skill .info { flex:1; }
+  .skill .nm { font-size:16px; font-weight:700; color:#2c3145; }
+  .skill .ds { font-size:12px; color:#8b93a7; margin-top:5px; line-height:1.5; }
+  .skill .tag { display:inline-block; font-size:11px; color:#0f9b8e; background:#e6f8f4;
+                border-radius:12px; padding:3px 9px; margin-top:8px; }
+  .skill .pick { color:#5b7cfa; font-size:20px; align-self:center; }
+
+  /* 剪映时间轴 */
+  .jy { position:absolute; inset:0; background:#1b1e28; display:flex; flex-direction:column; }
+  .jy .bar { height:42px; background:#262a38; display:flex; align-items:center; padding:0 16px; gap:16px; color:#aeb4c6; font-size:12px; }
+  .jy .bar b { color:#fff; font-size:15px; }
+  .jy .stage { flex:1; display:flex; min-height:0; }
+  .jy .preview { flex:1; background:#0e1017; display:flex; align-items:center; justify-content:center; position:relative; }
+  .jy .preview .ph { width:150px; height:260px; background:linear-gradient(160deg,#2b3042,#1a1e2a);
+                     border-radius:10px; display:flex; align-items:center; justify-content:center; color:#5a6178; font-size:13px; }
+  .jy .insp { width:190px; background:#222634; border-left:1px solid #303548; padding:14px; color:#99a0b6; font-size:12px; }
+  .jy .insp h4 { color:#dfe3ef; font-size:13px; margin-bottom:10px; }
+  .jy .insp .kv { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #2d3243; }
+  .jy .tl { height:190px; background:#202431; border-top:1px solid #303548; padding:10px 14px; }
+  .jy .ruler { height:20px; border-bottom:1px solid #383e52; margin-left:70px; color:#6f778f; font-size:10px;
+               display:flex; justify-content:space-between; }
+  .track { height:40px; display:flex; align-items:center; margin-top:7px; }
+  .track .lb { width:64px; color:#7d859c; font-size:11px; flex:none; }
+  .clip { height:30px; border-radius:5px; display:flex; align-items:center; padding:0 9px; font-size:11px; color:#fff; margin-right:3px; }
+  .c-v { background:#2f6fd0 }.c-t { background:#8a5cf6 }.c-a { background:#1f9d7a }
+  .playhead { position:absolute; left:56%; top:0; bottom:0; width:2px; background:#ff5a5f; z-index:4; }
+  .playhead::before { content:""; position:absolute; top:0; left:-6px; border-left:7px solid transparent;
+                      border-right:7px solid transparent; border-top:9px solid #ff5a5f; }
+
+  /* 两步流程（纯示意，不用窗口） */
+  .steps { width:900px; height:560px; position:relative; background:
+           linear-gradient(180deg,#fbfafc,#f3f4f9); }
+  .steps h3 { text-align:center; font-size:22px; color:#3a3f52; padding-top:34px; font-weight:800; }
+  .card { position:absolute; top:130px; width:340px; height:300px; background:#fff;
+          border:2px solid #e0e4ee; border-radius:18px; box-shadow:0 10px 30px rgba(50,60,100,.09); padding:22px; }
+  .card.l{ left:52px } .card.r{ right:52px; border-color:#5b7cfa; }
+  .card .num { width:44px; height:44px; border-radius:50%; background:#5b7cfa; color:#fff;
+               font-size:22px; font-weight:800; display:flex; align-items:center; justify-content:center; margin-bottom:14px; }
+  .card.r .num { background:#0f9b8e; }
+  .card h4 { font-size:19px; color:#2c3145; margin-bottom:14px; }
+  .card p { font-size:14px; color:#6b7388; line-height:1.9; }
+  .card .em { color:#3451d8; font-weight:700; }
+  .arrow { position:absolute; top:265px; left:50%; transform:translateX(-50%); font-size:46px; color:#5b7cfa; font-weight:800; }
+</style>
+</head>
+<body>
+
+<!-- 1. 权限切换 -->
+<div class="panel" id="ui_permission">
+  <div class="win">
+    <div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="title">WorkBuddy</span></div>
+    <div class="body">
+      <div class="side">
+        <div class="brand"><i></i> WorkBuddy</div>
+        <div class="newbtn">＋ 新建任务</div>
+        <div class="sect">任务列表</div>
+        <div class="sess on">● 剪辑自动化</div>
+        <div class="sess">○ 素材整理</div>
+        <div class="sess">○ 脚本改写</div>
+      </div>
+      <div class="main">
+        <div class="hint">第一步 · 在输入框下方切换权限</div>
+        <div class="prompt">
+          <div class="txt">安装 GitHub 上的 jianying-editor 技能<span class="caret"></span></div>
+          <div class="row"><span class="pill">＋ 添加文件</span><span class="pill">技能 ▾</span>
+            <span class="send">↑</span></div>
+        </div>
+        <div class="permwrap">
+          <div class="permbtn">🔒 权限：<b>仅询问模式</b> ▾</div>
+          <div class="menu">
+            <div class="mi"><span class="ic">○</span><span>仅询问<small>每步操作前询问确认</small></span>
+              <span class="check"></span></div>
+            <div class="mi"><span class="ic">◐</span><span>允许编辑<small>自动改文件，命令需确认</small></span></div>
+            <div class="mi hot"><span class="ic">●</span><span>允许完全访问<small>自动执行全部操作，无需逐步确认</small></span>
+              <span class="check">✓</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. 新建任务拖素材 -->
+<div class="panel" id="ui_newtask">
+  <div class="win">
+    <div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="title">WorkBuddy · 新建任务</span></div>
+    <div class="body">
+      <div class="side">
+        <div class="brand"><i></i> WorkBuddy</div>
+        <div class="newbtn">＋ 新建任务</div>
+        <div class="sect">任务列表</div>
+        <div class="sess on">● 新建任务</div>
+      </div>
+      <div class="main">
+        <div class="hint">第二步 · 把视频素材拖进来</div>
+        <div class="drop">
+          <div style="font-size:40px;color:#8a9bea">⇩</div>
+          <div class="big">把视频素材拖到这里</div>
+          <div class="sub">支持 mp4 / mov / png / mp3，可多选</div>
+          <div class="files">
+            <div class="file"><span class="fi">🎬</span><span class="fn">口播_01.mp4</span></div>
+            <div class="file"><span class="fi">🎬</span><span class="fn">vlog_02.mp4</span></div>
+            <div class="file"><span class="fi">🖼</span><span class="fn">封面.png</span></div>
+            <div class="file"><span class="fi">🎵</span><span class="fn">bgm.mp3</span></div>
+          </div>
+        </div>
+        <div class="prompt" style="margin-top:14px">
+          <div class="txt">把这段口播剪成竖屏视频，配字幕和音乐<span class="caret"></span></div>
+          <div class="row"><span class="pill">＋ 添加文件</span><span class="pill">技能 ▾</span>
+            <span class="send">↑</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3. 选技能 -->
+<div class="panel" id="ui_skillpick">
+  <div class="win">
+    <div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="title">WorkBuddy · 选择技能</span></div>
+    <div class="body">
+      <div class="side">
+        <div class="brand"><i></i> WorkBuddy</div>
+        <div class="sect">技能库</div>
+        <div class="sess on">● 视频剪辑</div>
+        <div class="sess">○ 文档写作</div>
+        <div class="sess">○ 数据分析</div>
+      </div>
+      <div class="main">
+        <div class="hint">选上刚才装好的技能，发给 WorkBuddy</div>
+        <div class="search"><span class="k">🔍</span> jianying-editor<span class="caret"></span></div>
+        <div class="skill sel">
+          <div class="ico">✂</div>
+          <div class="info">
+            <div class="nm">jianying-editor · 剪映自动化剪辑</div>
+            <div class="ds">一句话把配音、字幕、配乐、转场排进剪映时间轴，打开剪映即可微调导出</div>
+            <span class="tag">已安装 · v1.7</span>
+          </div>
+          <div class="pick">✓</div>
+        </div>
+        <div class="prompt" style="margin-top:16px">
+          <div class="txt">用 jianying-editor 把素材剪成 vlog<span class="caret"></span></div>
+          <div class="row"><span class="pill">＋ 添加文件</span><span class="pill">已选：剪映技能</span>
+            <span class="send">↑</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 4. 剪映时间轴微调 -->
+<div class="panel" id="ui_timeline">
+  <div class="jy">
+    <div class="bar"><b>剪映专业版</b><span>文件</span><span>编辑</span><span>导出</span>
+      <span style="margin-left:auto">1080×1920 · 30fps</span></div>
+    <div class="stage">
+      <div class="preview"><div class="ph">预览窗口</div><div class="playhead"></div></div>
+      <div class="insp">
+        <h4>文本属性</h4>
+        <div class="kv"><span>字体</span><span>思源黑体</span></div>
+        <div class="kv"><span>字号</span><span>48</span></div>
+        <div class="kv"><span>颜色</span><span>白色</span></div>
+        <div class="kv"><span>描边</span><span>关闭</span></div>
+        <div class="kv"><span>动画</span><span>打字机</span></div>
+        <div style="margin-top:14px;color:#6fd0b4">✓ 工程文件可随时打开微调</div>
+      </div>
+    </div>
+    <div class="tl">
+      <div class="ruler"><span>0s</span><span>5s</span><span>10s</span><span>15s</span><span>20s</span></div>
+      <div class="track"><span class="lb">视频</span>
+        <span class="clip c-v" style="width:150px">口播_01.mp4</span>
+        <span class="clip c-v" style="width:120px">vlog_02.mp4</span>
+        <span class="clip c-v" style="width:90px">封面.png</span></div>
+      <div class="track"><span class="lb">字幕</span>
+        <span class="clip c-t" style="width:110px">字幕 01</span>
+        <span class="clip c-t" style="width:110px">字幕 02</span>
+        <span class="clip c-t" style="width:110px">字幕 03</span></div>
+      <div class="track"><span class="lb">音频</span>
+        <span class="clip c-a" style="width:360px">bgm.mp3</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- 5. 两步流程 -->
+<div class="panel steps" id="ui_steps">
+  <h3>只需两步，直接搞定</h3>
+  <div class="card l">
+    <div class="num">1</div>
+    <h4>改权限 · 装技能</h4>
+    <p>把 WorkBuddy 权限切换成<br><span class="em">「允许完全访问」</span><br>发指令自动装好剪映技能</p>
+  </div>
+  <div class="arrow">➜</div>
+  <div class="card r">
+    <div class="num">2</div>
+    <h4>拖素材 · 下指令</h4>
+    <p>新建任务，拖入视频素材<br><span class="em">指令越详细效果越好</span><br>选技能交给 WorkBuddy 执行</p>
+  </div>
+</div>
+
+</body>
+</html>

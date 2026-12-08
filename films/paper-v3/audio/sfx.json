@@ -1,0 +1,49 @@
+{
+ "events": [
+  {
+   "kind": "pen",
+   "t": 0.474,
+   "dur": 2.624,
+   "why": "hero"
+  },
+  {
+   "kind": "pen",
+   "t": 3.122,
+   "dur": 2.068,
+   "why": "key-line"
+  },
+  {
+   "kind": "pen",
+   "t": 7.102,
+   "dur": 2.068,
+   "why": "key-line"
+  },
+  {
+   "kind": "pen",
+   "t": 10.91,
+   "dur": 2.068,
+   "why": "key-line"
+  },
+  {
+   "kind": "stamp",
+   "t": 22.663,
+   "why": "seal"
+  },
+  {
+   "kind": "pen",
+   "t": 23.722,
+   "dur": 1.88,
+   "why": "key-line"
+  },
+  {
+   "kind": "pen",
+   "t": 34.917,
+   "dur": 2.068,
+   "why": "key-line"
+  }
+ ],
+ "gain": {
+  "pen": 0.03,
+  "stamp": 0.17
+ }
+}

@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.films-tmp/
+films/*/out/*.mp4
+films/*/out/*.jpg
+films/*/audio/*.wav
+*.zip
+_*.py
+_*.mjs
+_dbg*.mjs

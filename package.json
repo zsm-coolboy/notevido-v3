@@ -1,0 +1,17 @@
+{
+  "name": "notevido-v3",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NoteVido: one-page visual notes vertical video with lemo templates and stroke-by-stroke handwriting",
+  "scripts": {
+    "plan": "node workflow/engine/hyperframes.mjs plan paper-v3",
+    "stills": "node workflow/engine/hyperframes.mjs stills paper-v3 1,9,17,29,34",
+    "video": "node workflow/engine/hyperframes.mjs video paper-v3",
+    "make": "node workflow/engine/hyperframes.mjs make paper-v3",
+    "check": "node workflow/engine/hyperframes.mjs check paper-v3"
+  },
+  "dependencies": {
+    "playwright-core": "1.63.0"
+  }
+}
